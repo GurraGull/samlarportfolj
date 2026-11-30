@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-26T09:54+01:00",
+  "checked_at": "2026-11-30T09:49+01:00",
   "source": "Games Island MCP https://mcp.games-island.eu/mcp search_products: Collector Booster Display, 30th Celebration, Evolving Skies",
   "rules": "Ingen prisinhämtning (butikens regel för KI). Ingen crawling av games-island.eu. Read-only.",
   "products": {
@@ -106,14 +106,14 @@
       "name": "Edge of Eternities Collector Booster Display - Japanisch",
       "kind": "mtg_collector_display",
       "language": "japanska",
-      "status": "in_stock",
-      "status_raw": "auf Lager",
+      "status": "out_of_stock",
+      "status_raw": "Ausverkauft",
       "date": null,
       "url": "https://games-island.eu/Edge-of-Eternities-Collector-Booster-Display-Japanisch",
       "item_id": null,
       "buylist_id": null,
       "first_seen": "2026-11-26T09:54+01:00",
-      "changed_at": "2026-11-26T09:54+01:00"
+      "changed_at": "2026-11-30T09:49+01:00"
     },
     "948901": {
       "kArtikel": 948901,
@@ -442,14 +442,14 @@
       "name": "MTG - Star Trek Collector Booster Display - Englisch",
       "kind": "mtg_collector_display",
       "language": "engelska",
-      "status": "out_of_stock",
-      "status_raw": "Ausverkauft",
+      "status": "in_stock",
+      "status_raw": "auf Lager",
       "date": null,
       "url": "https://games-island.eu/MTG-Star-Trek-Collector-Booster-Display-Englisch",
       "item_id": null,
       "buylist_id": "bl-trk-cbb",
       "first_seen": "2026-10-19T16:07+02:00",
-      "changed_at": "2026-11-14T23:45+01:00"
+      "changed_at": "2026-11-30T09:49+01:00"
     },
     "946305": {
       "kArtikel": 946305,
@@ -747,8 +747,7 @@
     }
   },
   "last_events": [
-    "GAMES ISLAND RESTOCK: March of the Machine: The Aftermath Collector Booster Display - Englisch – auf Lager (out_of_stock → in_stock) https://games-island.eu/March-of-the-Machine-The-Aftermath-Collector-Booster-Display-Englisch",
-    "GAMES ISLAND SLUT: Pokemon TCG - 30th Celebration Collection Mini Tin (1x zufällig) - Englisch – Ausverkauft"
+    "GAMES ISLAND RESTOCK: MTG - Star Trek Collector Booster Display - Englisch – auf Lager (out_of_stock → in_stock) https://games-island.eu/MTG-Star-Trek-Collector-Booster-Display-Englisch"
   ],
-  "last_events_at": "2026-11-26T09:54+01:00"
+  "last_events_at": "2026-11-30T09:49+01:00"
 }
