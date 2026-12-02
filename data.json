@@ -7972,6 +7972,20 @@
           "stock_checked_at": "2026-11-30T10:07+01:00",
           "stock_evidence": "Shopify .js available=True, pris 1666",
           "checked_price": 1666.0
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Amazon.se",
+          "seller": "Amazon (skickas av Amazon)",
+          "price": 2668.5,
+          "currency": "SEK",
+          "shipping": 0.0,
+          "origin": "SE",
+          "in_stock": true,
+          "url": "https://www.amazon.se/dp/B0H8SV3WJ8",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sökresultat 2 dec: Add to basket (ny köpbar mot See options 25 nov), 2 668,50 kr, fri frakt på första order som skickas av Amazon, leveransdatum ej visat. Landat 2 669 kr vs Cardmarket-trend €110,32 ≈ 1236 kr (+116 %), långt över köpgräns 1 100 kr landat. Ingen affär."
         }
       ],
       "image": {
@@ -9346,6 +9360,20 @@
           "stock_checked_at": "2026-11-30T10:07+01:00",
           "stock_evidence": "Shopify .js available=True, pris 699.9",
           "checked_price": 699.9
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Amazon.de",
+          "seller": "JS-Warenhandel",
+          "price": 872.23,
+          "currency": "USD",
+          "shipping": 8.76,
+          "origin": "EU",
+          "in_stock": true,
+          "url": "https://www.amazon.de/dp/B0GWSDDFFJ",
+          "seller_rating": null,
+          "language": "English",
+          "notes": "Produktsida 2 dec 13:51: featured offer tillbaka efter 25 nov utan pris. USD 872,23 + 8,76 frakt, säljs/skickas av JS-Warenhandel (tredjepart, säljarbetyg ej visat), endast 1 kvar, leverans 19–23 dec till Sverige. Sidan visar USD vid leverans till Sverige. Landat ≈ 9012 kr vs Cardmarket-trend €543,09 ≈ 6087 kr (+48 %). New (2) from USD 872,23 (ej öppnade). Gustaf äger redan displayen; ingen affär."
         }
       ],
       "image": {
@@ -15764,6 +15792,20 @@
           "http_status": 200,
           "stock_checked_at": "2026-11-30T10:08+01:00",
           "stock_evidence": "schema.org availability=InStock"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Amazon.se",
+          "seller": "Amazon (skickas av Amazon)",
+          "price": 5433.0,
+          "currency": "SEK",
+          "shipping": 0.0,
+          "origin": "SE",
+          "in_stock": true,
+          "url": "https://www.amazon.se/dp/B0DWVDFYX1",
+          "seller_rating": null,
+          "language": "English",
+          "notes": "Sökresultat 2 dec: Add to basket, 5 433,00 kr (upp från 4 999 kr 25 nov), fri frakt på första order som skickas av Amazon, leveransdatum ej visat. Landat 5 433 kr vs Cardmarket-trend €348,87 ≈ 3910 kr (+39 %). Ej nytt i lager, ingen affär."
         }
       ],
       "alerts": [],
@@ -17477,6 +17519,20 @@
           "stock_checked_at": "2026-11-30T10:09+01:00",
           "stock_evidence": "Shopify .js available=True, pris 4357",
           "checked_price": 4357.0
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Amazon.se",
+          "seller": "Amazon (skickas av Amazon)",
+          "price": 4410.07,
+          "currency": "SEK",
+          "shipping": 0.0,
+          "origin": "SE",
+          "in_stock": true,
+          "url": "https://www.amazon.se/dp/B0G881RW2S",
+          "seller_rating": null,
+          "language": "English",
+          "notes": "Sökresultat 2 dec: Add to basket, 4 410,07 kr (ned från 5 318,98 kr 25 nov), visad median 5 348,18 kr. Fri frakt fre 11 dec vid första order som skickas av Amazon. Titeln i sökresultatet sade Trading Booster Box, men ASIN B0G881RW2S är den kända engelska Collector-displayen. Landat 4 410 kr vs Cardmarket-trend €326,91 ≈ 3664 kr (+20 %). Ej nytt i lager, ingen affär."
         }
       ],
       "alerts": [],
