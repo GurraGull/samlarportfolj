@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-12-02T13:51+01:00",
-  "note": "2 dec 13:51: Veckokoll (4 sidladdningar). Hobbit amazon.de B0GWSDDFFJ produktsida: featured offer tillbaka, JS-Warenhandel USD 872,23+8,76 (1 kvar, lev. 19–23 dec), landat ≈ 9012 kr vs trend €543,09 ≈ 6087 kr (+48 %). Inget larm (redan ägd; tredjepart utan visat säljarbetyg; över trend). amazon.de CBB-sök (övre rad verifierad): Star Trek B0H6KL85R3 USD 510,96+7,42 (lev. 14 dec, landat ≈ 5303 kr vs trend €344,19 ≈ 3858 kr, +37 %, redan i lager); Avatar B0FHJHP2DK USD 519,74+22 (1 kvar, 9–15 dec, ≈ 5542 kr, +29 %). MSH engelsk B0G881RW2S ej på sida 1. Övriga engelska träffar under veck endast från första passet (fliken stängd före omskärmbild): Spider-Man 469,15+7,37; TMNT 465,11+16,86; Reality Fracture rapporterad köpbar 525,30+9,23 (osäker, ej skärmbild, +72 % vs trend, inget larm). Säljare ej visade i sök. amazon.se CBB-sök (övre rad verifierad): MSH 4 410,07 kr (ned från 5 318,98, skickas av Amazon, lev. fre 11 dec, +20 % vs trend); Spider-Man 5 433 kr (upp från 4 999, skickas av Amazon, +39 %). Reality Fracture See options from 1 800 kr (2 erbjudanden, ingen featured offer — inte räknad som köpbar). Innistrad See options from 4 100,36 kr. Avatar/TMNT/Star Trek/Hobbit ej på övre sidan. amazon.se 30th ETB-sök: B0H8SV3WJ8 nu köpbar 2 668,50 kr skickas av Amazon (var See options 25 nov), +116 % vs trend €110,32 ≈ 1236 kr — inget larm (ingen affär). B0H78BB9TY och B0H8SVJL9F fortfarande bara See options. Inga larm.",
+  "last_checked": "2026-12-09T13:50+01:00",
+  "note": "9 dec: Veckokoll (3 sidladdningar). Hobbit amazon.de B0GWSDDFFJ: ingen featured offer, bara See All Buying Options (ej köpbar, erbjudandelistan ej öppnad). amazon.de CBB-sök: Avatar USD 511,40 (3 kvar), TMNT 462,43+16,77 (lev. 16-22 dec), Spider-Man 444,83+7,32 (lev. 19 dec, ca +18 % vs trend), Star Trek 500,53+7,39 (lev. 18 dec). amazon.se CBB-sök: Avatar 4 410,07 kr, Spider-Man 5 184,72 kr, Reality Fracture 5 928,52 kr, Innistrad 4 100,36 kr (+216 frakt). Hobbit spelboosterbox 2 245,50 kr är Play Booster, inte collector. Inga larm.",
   "listings": {
     "amazon.se/B0996W4YC6": {
       "item": "mtg-innistrad-midnight-hunt-cbb",
@@ -596,8 +596,12 @@
   "pending_checks": [],
   "unchecked": [
     {
-      "what": "Hobbit offers list (See All Buying Options / other sellers)",
-      "reason": "Featured offer fanns redan på produktsidan; 4-lastgräns, listan öppnades inte. New (2) from USD 872.23 visades."
+      "what": "amazon.se 30th ETB-sök",
+      "reason": "4-lastgräns/partiellt pass 9 dec, ej laddad"
+    },
+    {
+      "what": "Hobbit offers list",
+      "reason": "ej öppnad (lastgräns)"
     }
   ],
   "run_log": [
@@ -655,11 +659,16 @@
       "at": "2026-12-02T13:51+01:00",
       "result": "lyckad: Hobbit-produktsida (featured offer JS-Warenhandel USD 872,23+8,76, inget larm — redan ägd, över trend), amazon.de CBB-sök, amazon.se CBB-sök (MSH ned till 4 410,07 kr), amazon.se 30th ETB-sök (B0H8SV3WJ8 nu köpbar 2 668,50 kr, långt över trend). Inga larm.",
       "alerts": 0
+    },
+    {
+      "at": "2026-12-09T13:50+01:00",
+      "result": "lyckad (partiell): Hobbit-sida (ej köpbar), amazon.de CBB-sök, amazon.se CBB-sök. ETB-sök ej laddad. Inga larm.",
+      "alerts": 0
     }
   ],
   "consecutive_failed_runs": 0,
   "blocked_note": null,
-  "last_successful_check": "2026-12-02T13:51+01:00",
+  "last_successful_check": "2026-12-09T13:50+01:00",
   "keepa_alerts_ignored": [
     {
       "at": "2026-10-30T05:36+01:00",
