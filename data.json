@@ -8163,6 +8163,34 @@
           "seller_rating": null,
           "language": "engelska",
           "notes": "Max 1/kund; Shopify .js 2026-12-14 available=true (tidigare 995/1195 kr)"
+        },
+        {
+          "date": "2026-12-16",
+          "source": "Amazon.se",
+          "seller": "ej visad i sök",
+          "price": 2271.99,
+          "currency": "SEK",
+          "shipping": 0.0,
+          "origin": "SE",
+          "in_stock": true,
+          "url": "https://www.amazon.se/dp/B0H8SV3WJ8",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sökresultat 16 dec: Add to basket, 2 271,99 kr (ned från 2 668,50 kr 2 dec), fri frakt 24–29 dec, endast 3 kvar. Landat 2 272 kr vs Cardmarket-trend €106,66 (9 dec) ≈ 1 203 kr (+89 %). Ingen affär."
+        },
+        {
+          "date": "2026-12-16",
+          "source": "Amazon.se",
+          "seller": "ej visad i sök",
+          "price": 1901.91,
+          "currency": "SEK",
+          "shipping": 216.29,
+          "origin": "SE",
+          "in_stock": true,
+          "url": "https://www.amazon.se/dp/B0H78BB9TY",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sökresultat 16 dec: nu Add to basket (var See options 2 dec), 1 901,91 kr + 216,29 kr frakt, lev. 24–30 dec, endast 4 kvar. Landat 2 118 kr vs Cardmarket-trend €106,66 ≈ 1 203 kr (+76 %). Ingen affär."
         }
       ],
       "image": {
@@ -9620,6 +9648,20 @@
           "stock_checked_at": "2026-12-14T09:52+01:00",
           "stock_evidence": "Shopify .js available=False, pris 699.9",
           "checked_price": 699.9
+        },
+        {
+          "date": "2026-12-16",
+          "source": "Amazon.de",
+          "seller": "Booghe Toys (62 % positiva senaste 12 mån, ej ansedd)",
+          "price": 1563.12,
+          "currency": "USD",
+          "shipping": 17.23,
+          "origin": "EU",
+          "in_stock": true,
+          "url": "https://www.amazon.de/dp/B0GWSDDFFJ",
+          "seller_rating": "62% positive over last 12 months",
+          "language": "English",
+          "notes": "Produktsida 16 dec: ingen featured offer. Erbjudandelistan: enda erbjudandet Booghe Toys, New USD 1 563,12 + 17,23 frakt, lev. 4–21 jan. Landat ≈ 16 474 kr vs Cardmarket-trend €577,45 (9 dec) ≈ 6 513 kr (+153 %). Ej ansedd säljare. Gustaf äger redan displayen; ingen affär."
         }
       ],
       "image": {
