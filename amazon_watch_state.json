@@ -515,7 +515,14 @@
       "price_usd": 517.43,
       "shipping_usd": 9.24,
       "seller": "ej visad i sök 2 dec",
-      "delivery": "22–23 dec"
+      "delivery": "22–23 dec",
+      "keepa_alert": {
+        "at": "2026-12-17T17:35+01:00",
+        "new_eur": 390.99,
+        "desired_eur": 449.91,
+        "cause": "Price changed after desired price",
+        "verified": false
+      }
     },
     "amazon.se/B0DP1Q9H2Q": {
       "item": "mtg-aetherdrift-cbb",
@@ -766,6 +773,16 @@
       "cardmarket_trend_eur": 306.73,
       "trend_date": "2026-11-12",
       "verdict": "ej affär: åter i lager men 514,98 € är ~68 % över Cardmarket-trend och över Keepa-gränsen 449,91 €; Gustaf har redan en beställd; ingen Amazon-sidladdning gjord, Gustaf ej notifierad"
+    },
+    {
+      "at": "2026-12-17T17:35+01:00",
+      "item": "mtg-reality-fracture-cbb",
+      "title": "Reality Fracture Collector Booster | 12 Booster (amazon.de B0GXC667JV, Keepa)",
+      "keepa_price_eur": 390.99,
+      "keepa_desired_eur": 449.91,
+      "cardmarket_trend_eur": 284.43,
+      "trend_date": "2026-12-17",
+      "verdict": "ej affär: Ny €390,99 (exkl. frakt) är ~37 % över Cardmarket-trend; Gustaf har redan en RF CBB beställd. Ingen Amazon-sidladdning gjord, Gustaf ej notifierad"
     }
   ]
 }
