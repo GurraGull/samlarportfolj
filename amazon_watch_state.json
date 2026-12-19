@@ -174,7 +174,7 @@
     "amazon.se/B0DWVDFYX1": {
       "item": "mtg-marvel-s-spider-man-cbb",
       "in_stock": true,
-      "price_sek": 5433.0,
+      "price_sek": 5433,
       "shipping_sek": 0,
       "lang": "English",
       "seen": "2026-12-02T13:51+01:00",
@@ -336,16 +336,16 @@
     "amazon.de/B0H78BB9TY": {
       "item": "pkm-30c-etb",
       "keepa_alert": {
-        "at": "2026-11-10T20:44+01:00",
-        "new_eur": 170.99,
+        "at": "2026-12-19T11:48+01:00",
+        "new_eur": 170.78,
         "keepa_threshold_eur": 294.03,
-        "cause": "New price dropped below desired",
-        "verified": true,
-        "verify_note": "En sidladdning 10 nov ~20:50: Amazon.de visar 'No featured offers available, Other sellers' (inget Buy Box-pris, ingen säljare/leverans i utdraget). Keepa Ny €170,99 (≈1 885 kr exkl. frakt) är ~43 % över Cardmarket-trend €119,66 (prisguide 2026-11-09, ≈1 319 kr) och över köpgräns 1 100 kr landat. Lägsta Keepa-nivån hittills (från €195,94/€253). Ingen affär, Gustaf ej notifierad."
+        "cause": "Price changed after desired price",
+        "verified": false,
+        "verify_note": "En försiktig HTTP-sidladdning av amazon.de/dp/B0H78BB9TY den 19 dec 11:49 gav HTTP 503 ('Tut uns Leid!'), ingen omprövning. Keepa Ny €170,78 (≈1 942 kr vid 11,3685 kr/€, exkl. frakt) är +62 % över Cardmarket-trend €105,29 (prisguide 2026-12-17, ≈1 197 kr) och endast €0,21 lägre än Keepa-larmet 10 nov (€170,99). Ingen affär, Gustaf ej notifierad."
       },
       "stock": "No featured offers (bara andra säljare)",
       "lang": "English",
-      "seen": "2026-11-10T20:50+01:00"
+      "seen": "2026-12-19T11:49+01:00"
     },
     "amazon.de/B0GF44F4MG": {
       "price_usd": 555.07,
@@ -373,7 +373,7 @@
     },
     "amazon.se/B0GXC667JV": {
       "item": "mtg-reality-fracture-cbb",
-      "price_sek": 1800.0,
+      "price_sek": 1800,
       "in_stock": false,
       "stock": "See options, 2 nya erbjudanden, ingen featured offer",
       "seen": "2026-12-02T13:51+01:00",
@@ -432,7 +432,7 @@
       "title": "Pokémon TCG 30th Anniversary Elite Trainer Box",
       "in_stock": false,
       "stock": "See options, 1 nytt erbjudande, ingen featured offer",
-      "price_sek": 2685.0,
+      "price_sek": 2685,
       "lang": "okänt (ej visat i sök)",
       "seen": "2026-12-16T13:45+01:00",
       "note": "Sök amazon.se 16 dec ~13:43: See options, No featured offers available, kr 2 685,00 (1 new offer). Inte köpbar. Oförändrat mot 2 dec.",
@@ -490,7 +490,7 @@
       "lang": "okänt (ser engelsk ut; ingen German Version-märkning)",
       "note": "amazon.de CBB-sök 16 dec: See options (var Add to basket USD 511,40 9 dec). Ingen featured offer nu. Pris från 9 dec behållet som senast sedda.",
       "seen": "2026-12-16T13:45+01:00",
-      "shipping_usd": 22.0,
+      "shipping_usd": 22,
       "seller": "ej visad i sök 2 dec",
       "delivery": "9–15 dec",
       "keepa_alert": {
