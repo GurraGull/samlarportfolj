@@ -783,6 +783,16 @@
       "cardmarket_trend_eur": 284.43,
       "trend_date": "2026-12-17",
       "verdict": "ej affär: Ny €390,99 (exkl. frakt) är ~37 % över Cardmarket-trend; Gustaf har redan en RF CBB beställd. Ingen Amazon-sidladdning gjord, Gustaf ej notifierad"
+    },
+    {
+      "at": "2026-12-19T06:16+01:00",
+      "item": "pkm-30c-etb",
+      "title": "Pokémon TCG 30. Jubiläums-Elite-Trainer-Box (amazon.de B0H78BB9TY, Keepa)",
+      "keepa_price_eur": 171.98,
+      "keepa_desired_eur": 310.36,
+      "cardmarket_trend_eur": 105.29,
+      "trend_date": "2026-12-17",
+      "verdict": "ej affär: Buy Box €171,98 (≈1 955 kr exkl. frakt) är ~63 % över Cardmarket-trend €105,29 (≈1 197 kr) och långt över köpgräns 1 100 kr landat; ingen Amazon-sidladdning gjord, Gustaf ej notifierad"
     }
   ]
 }
