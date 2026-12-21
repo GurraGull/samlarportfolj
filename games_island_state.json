@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T09:49+01:00",
+  "checked_at": "2026-12-21T09:50+01:00",
   "source": "Games Island MCP https://mcp.games-island.eu/mcp search_products: Collector Booster Display, 30th Celebration, Evolving Skies",
   "rules": "Ingen prisinhämtning (butikens regel för KI). Ingen crawling av games-island.eu. Read-only.",
   "products": {
@@ -86,6 +86,20 @@
       "buylist_id": null,
       "first_seen": "2026-10-19T16:07+02:00",
       "changed_at": "2026-10-19T16:07+02:00"
+    },
+    "876976": {
+      "kArtikel": 876976,
+      "name": "Duskmourn: House of Horror Collector Booster Display - Englisch",
+      "kind": "mtg_collector_display",
+      "language": "engelska",
+      "status": "out_of_stock",
+      "status_raw": "Ausverkauft",
+      "date": null,
+      "url": "https://games-island.eu/Duskmourn-House-of-Horror-Collector-Booster-Display-Englisch",
+      "item_id": "mtg-duskmourn-house-of-horror-cbb",
+      "buylist_id": null,
+      "first_seen": "2026-12-21T09:50+01:00",
+      "changed_at": "2026-12-21T09:50+01:00"
     },
     "950650": {
       "kArtikel": 950650,
@@ -747,8 +761,7 @@
     }
   },
   "last_events": [
-    "GAMES ISLAND SLUT: Avatar: The Last Airbender Collector Booster Display - Englisch – Ausverkauft",
-    "GAMES ISLAND RESTOCK: Pokemon TCG - 30th Celebration Collection Booster Bundle - Englisch – Vorverkauf - 2026-12-18 (out_of_stock → preorder) https://games-island.eu/Pokemon-TCG-30th-Celebration-Collection-Booster-Bundle-Englisch"
+    "GAMES ISLAND NY: Duskmourn: House of Horror Collector Booster Display - Englisch – Ausverkauft https://games-island.eu/Duskmourn-House-of-Horror-Collector-Booster-Display-Englisch"
   ],
-  "last_events_at": "2026-12-10T10:05+01:00"
+  "last_events_at": "2026-12-21T09:50+01:00"
 }
