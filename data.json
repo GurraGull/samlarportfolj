@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
   "rates": {
     "EUR": 11.283,
     "USD": 10.5409,
@@ -8313,6 +8313,34 @@
           "http_status": 200,
           "stock_checked_at": "2026-12-21T10:07+01:00",
           "stock_evidence": "Sök-/listsida – inte en specifik produkt, kan inte verifieras"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Amazon.de",
+          "seller": "ej visad i sök",
+          "price": 176.79,
+          "currency": "USD",
+          "shipping": 21.33,
+          "origin": "EU",
+          "in_stock": true,
+          "url": "https://www.amazon.de/dp/B0H8SV3WJ8",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sök 23 dec 13:42: Add to basket, 13 kvar, lev. 5–9 jan."
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Amazon.de",
+          "seller": "ej visad i sök",
+          "price": 187.07,
+          "currency": "USD",
+          "shipping": 16.68,
+          "origin": "EU",
+          "in_stock": true,
+          "url": "https://www.amazon.de/dp/B0H78BB9TY",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sök 23 dec 13:42: Add to basket, 10 kvar, lev. 4–8 jan (was USD 242,48)."
         }
       ],
       "image": {
@@ -17565,6 +17593,20 @@
           "http_status": 200,
           "stock_checked_at": "2026-12-21T10:09+01:00",
           "stock_evidence": "text: '…erar till uppsala 753 – uppdatera plats i lager antal: 1 2 3 4 5 6 7 8 9 10 11 12 13 14…'"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Amazon.se",
+          "seller": "ej visad i sök",
+          "price": 5653.59,
+          "currency": "SEK",
+          "shipping": 0.0,
+          "origin": "SE",
+          "in_stock": true,
+          "url": "https://www.amazon.se/dp/B0DWVDFYX1",
+          "seller_rating": null,
+          "language": "English",
+          "notes": "Sök 23 dec 13:41: Add to basket, fri leverans mån 28 dec."
         }
       ],
       "alerts": [],
@@ -18014,6 +18056,20 @@
           "http_status": 200,
           "stock_checked_at": "2026-12-21T10:09+01:00",
           "stock_evidence": "schema.org availability=OutOfStock"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Amazon.se",
+          "seller": "ej visad i sök",
+          "price": 4425.64,
+          "currency": "SEK",
+          "shipping": 0.0,
+          "origin": "SE",
+          "in_stock": true,
+          "url": "https://www.amazon.se/dp/B0FHJHP2DK",
+          "seller_rating": null,
+          "language": "English",
+          "notes": "Sök 23 dec 13:41: Add to basket, fri leverans mån 28 dec."
         }
       ],
       "alerts": [],
@@ -20538,6 +20594,20 @@
           "http_status": 200,
           "stock_checked_at": "2026-12-21T10:11+01:00",
           "stock_evidence": "schema.org availability=InStock"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Amazon.se",
+          "seller": "ej visad i sök",
+          "price": 5928.52,
+          "currency": "SEK",
+          "shipping": 0.0,
+          "origin": "SE",
+          "in_stock": true,
+          "url": "https://www.amazon.se/dp/B0GXC667JV",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sök 23 dec 13:41: Add to basket, fri leverans 8–12 jan. Säljare ej verifierad."
         }
       ],
       "alerts": [],
@@ -21461,6 +21531,20 @@
           "http_status": 200,
           "stock_checked_at": "2026-12-21T10:11+01:00",
           "stock_evidence": "schema.org availability=InStock"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Amazon.se",
+          "seller": "ej visad i sök (troligen tredjepart)",
+          "price": 4171.08,
+          "currency": "SEK",
+          "shipping": 216.29,
+          "origin": "SE",
+          "in_stock": true,
+          "url": "https://www.amazon.se/dp/B0996W4YC6",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sök 23 dec 13:41: Add to basket, 1 kvar, lev. 9–13 jan. Säljare ej verifierad."
         }
       ],
       "alerts": [],
