@@ -342,12 +342,14 @@
     "amazon.de/B0H78BB9TY": {
       "item": "pkm-30c-etb",
       "keepa_alert": {
-        "at": "2026-12-19T11:48+01:00",
-        "new_eur": 170.78,
-        "keepa_threshold_eur": 294.03,
+        "at": "2026-12-24T13:20+01:00",
+        "buy_box_eur": 160.7,
+        "new_eur": 160.7,
+        "keepa_threshold_buy_box_eur": 310.36,
+        "keepa_threshold_new_eur": 294.03,
         "cause": "Price changed after desired price",
         "verified": false,
-        "verify_note": "En försiktig HTTP-sidladdning av amazon.de/dp/B0H78BB9TY den 19 dec 11:49 gav HTTP 503 ('Tut uns Leid!'), ingen omprövning. Keepa Ny €170,78 (≈1 942 kr vid 11,3685 kr/€, exkl. frakt) är +62 % över Cardmarket-trend €105,29 (prisguide 2026-12-17, ≈1 197 kr) och endast €0,21 lägre än Keepa-larmet 10 nov (€170,99). Ingen affär, Gustaf ej notifierad."
+        "verify_note": "En försiktig HTTP-sidladdning av amazon.de/dp/B0H78BB9TY den 24 dec 13:20 gav HTTP 503, ingen omprövning. Keepa Buy Box/Ny €160,70 (≈1 804 kr vid 11,2235 kr/€, exkl. frakt) är +58 % över Cardmarket-trend €101,82 (prisguide 2026-12-24, ≈1 143 kr). Ingen affär, Gustaf ej notifierad."
       },
       "stock": "Add to basket, 10 kvar, Amazons val (sökresultat)",
       "lang": "English",
