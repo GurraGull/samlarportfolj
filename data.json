@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-30",
   "rates": {
     "EUR": 11.2335,
     "USD": 10.5212,
@@ -8432,6 +8432,34 @@
           "http_status": 200,
           "stock_checked_at": "2026-12-28T17:15+01:00",
           "stock_evidence": "Ingen lagerinfo hittad på sidan"
+        },
+        {
+          "date": "2026-12-30",
+          "source": "Amazon.se",
+          "seller": "skickas av Amazon",
+          "price": 2719.34,
+          "currency": "SEK",
+          "shipping": 0,
+          "origin": "SE",
+          "in_stock": true,
+          "url": "https://www.amazon.se/dp/B0H8SV3WJ8",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sök 30 dec: Add to basket. SEK 2719.34 + 0 frakt (upp från 2271.99), lev. mån 18 jan. Fri leverans anges för första order som skickas av Amazon. Landat ≈ 2 719 kr vs Cardmarket-trend €105.29 (2026-12-28, upp) ≈ 1 183 kr (+129.9 %). Inget larm."
+        },
+        {
+          "date": "2026-12-30",
+          "source": "Amazon.se",
+          "seller": "ej visad i sök",
+          "price": null,
+          "currency": "SEK",
+          "shipping": null,
+          "origin": "SE",
+          "in_stock": false,
+          "url": "https://www.amazon.se/dp/B0H78BB9TY",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sök 30 dec: Currently unavailable; See options. Inte bekräftat köpbar nu. Inget larm."
         }
       ],
       "image": {
@@ -18154,6 +18182,34 @@
           "http_status": 200,
           "stock_checked_at": "2026-12-28T17:18+01:00",
           "stock_evidence": "text: '…829 , 68 kr gratis leverans från amazon tillfälligt slut. magic: the gathering | marvel super he…'"
+        },
+        {
+          "date": "2026-12-30",
+          "source": "Amazon.de",
+          "seller": "ej visad i sök",
+          "price": 462.19,
+          "currency": "USD",
+          "shipping": 7.2,
+          "origin": "EU",
+          "in_stock": true,
+          "url": "https://www.amazon.de/dp/B0DWVDFYX1",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sök 30 dec: Add to basket. USD 462.19 + 7.2 frakt (ned från 469.15), lev. mån 11 jan. Landat ≈ 4 939 kr vs Cardmarket-trend €343.15 (2026-12-28, upp) ≈ 3 855 kr (+28.1 %). More buying choices USD 422,52 (5 used & new). Säljare ej visad i sök. Inget larm."
+        },
+        {
+          "date": "2026-12-30",
+          "source": "Amazon.se",
+          "seller": "skickas av Amazon",
+          "price": 5473.36,
+          "currency": "SEK",
+          "shipping": 0,
+          "origin": "SE",
+          "in_stock": true,
+          "url": "https://www.amazon.se/dp/B0DWVDFYX1",
+          "seller_rating": null,
+          "language": "English",
+          "notes": "Sök 30 dec: Add to basket. SEK 5473.36 + 0 frakt (ned från 5653.59), lev. fre 15 jan. Fri leverans anges för första order som skickas av Amazon. Landat ≈ 5 473 kr vs Cardmarket-trend €343.15 (2026-12-28, upp) ≈ 3 855 kr (+42.0 %). Inget larm."
         }
       ],
       "alerts": [],
@@ -18657,6 +18713,34 @@
           "http_status": 200,
           "stock_checked_at": "2026-12-28T17:18+01:00",
           "stock_evidence": "text: '…till stockholm 100 04 – uppdatera plats i lager antal: 1 2 3 4 5 6 7 8 9 10 11 12 13 14…'"
+        },
+        {
+          "date": "2026-12-30",
+          "source": "Amazon.de",
+          "seller": "ej visad i sök",
+          "price": 523.9,
+          "currency": "USD",
+          "shipping": 19.65,
+          "origin": "EU",
+          "in_stock": true,
+          "url": "https://www.amazon.de/dp/B0FJNQ3DHX",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sök 30 dec: Add to basket, 1 kvar. USD 523.9 + 19.65 frakt (ned från 550.65), lev. 9–12 jan. Landat ≈ 5 719 kr vs Cardmarket-trend €382.71 (2026-12-28, ned) ≈ 4 299 kr (+33.0 %). More buying choices USD 518,56 (7 new offers). Säljare ej visad i sök. Inget larm."
+        },
+        {
+          "date": "2026-12-30",
+          "source": "Amazon.se",
+          "seller": "skickas av Amazon",
+          "price": 4403.3,
+          "currency": "SEK",
+          "shipping": 0,
+          "origin": "SE",
+          "in_stock": true,
+          "url": "https://www.amazon.se/dp/B0FHJHP2DK",
+          "seller_rating": null,
+          "language": "English",
+          "notes": "Sök 30 dec: Add to basket. SEK 4403.3 + 0 frakt (ned från 4425.64), lev. mån 18 jan. Fri leverans anges för första order som skickas av Amazon. Landat ≈ 4 403 kr vs Cardmarket-trend €382.71 (2026-12-28, ned) ≈ 4 299 kr (+2.4 %). Inget larm."
         }
       ],
       "alerts": [],
@@ -20160,6 +20244,20 @@
           "stock_checked_at": "2026-12-28T17:19+01:00",
           "stock_evidence": "Shopify .js available=True, pris 4350",
           "checked_price": 4350.0
+        },
+        {
+          "date": "2026-12-30",
+          "source": "Amazon.de",
+          "seller": "ej visad i sök",
+          "price": 444.24,
+          "currency": "USD",
+          "shipping": 9.03,
+          "origin": "EU",
+          "in_stock": true,
+          "url": "https://www.amazon.de/dp/B0GF44F4MG",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sök 30 dec: Add to basket, 1 kvar. USD 444.24 + 9.03 frakt (ned från 555.07), lev. 12–13 jan. Landat ≈ 4 769 kr vs Cardmarket-trend €328.08 (2026-12-28, upp) ≈ 3 685 kr (+29.4 %). Säljare ej visad i sök. Inget larm."
         }
       ],
       "alerts": [],
@@ -21244,6 +21342,34 @@
           "http_status": 200,
           "stock_checked_at": "2026-12-28T17:19+01:00",
           "stock_evidence": "text: '… 100 04 – uppdatera plats endast 9 kvar i lager – beställ snart. antal: 1 2 3 4 5 6 7 8…'"
+        },
+        {
+          "date": "2026-12-30",
+          "source": "Amazon.de",
+          "seller": "ej visad i sök",
+          "price": 513.21,
+          "currency": "USD",
+          "shipping": 9.11,
+          "origin": "EU",
+          "in_stock": true,
+          "url": "https://www.amazon.de/dp/B0GXC667JV",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sök 30 dec: Add to basket, 9 kvar. USD 513.21 + 9.11 frakt (ned från 517.43), lev. 9–11 jan. Landat ≈ 5 495 kr vs Cardmarket-trend €291.92 (2026-12-28, upp) ≈ 3 279 kr (+67.6 %). Säljare ej visad i sök. Inget larm."
+        },
+        {
+          "date": "2026-12-30",
+          "source": "Amazon.se",
+          "seller": "ej visad i sök",
+          "price": null,
+          "currency": "SEK",
+          "shipping": null,
+          "origin": "SE",
+          "in_stock": false,
+          "url": "https://www.amazon.se/dp/B0GXC667JV",
+          "seller_rating": null,
+          "language": "English",
+          "notes": "Sök 30 dec: See options (ingen featured offer). Inte bekräftat köpbar nu. from 5 928,52 kr (3 new offers). Inget larm."
         }
       ],
       "alerts": [],
@@ -22221,6 +22347,34 @@
           "http_status": 200,
           "stock_checked_at": "2026-12-28T17:20+01:00",
           "stock_evidence": "text: '… 100 04 – uppdatera plats endast 1 kvar i lager – beställ snart. 4 171,08 kr 4 171 , 08…'"
+        },
+        {
+          "date": "2026-12-30",
+          "source": "Amazon.de",
+          "seller": "ej visad i sök",
+          "price": 334.47,
+          "currency": "USD",
+          "shipping": 9.61,
+          "origin": "EU",
+          "in_stock": true,
+          "url": "https://www.amazon.de/dp/B0996W4YC6",
+          "seller_rating": null,
+          "language": "English",
+          "notes": "Sök 30 dec: Add to basket. USD 334.47 + 9.61 frakt (inget aktuellt pris vid förra kontrollen), lev. 15–21 jan. Landat ≈ 3 620 kr vs Cardmarket-trend €195.27 (2026-12-28, upp) ≈ 2 194 kr (+65.0 %). Skickas vanligen inom 4–5 dagar. Säljare ej visad i sök. Inget larm."
+        },
+        {
+          "date": "2026-12-30",
+          "source": "Amazon.se",
+          "seller": "ej visad i sök",
+          "price": null,
+          "currency": "SEK",
+          "shipping": null,
+          "origin": "SE",
+          "in_stock": false,
+          "url": "https://www.amazon.se/dp/B0996W4YC6",
+          "seller_rating": null,
+          "language": "okänt",
+          "notes": "Sök 30 dec: See options (ingen featured offer). Inte bekräftat köpbar nu. 4 171,08 kr (1 new offer). Inget larm."
         }
       ],
       "alerts": [],

@@ -1,19 +1,25 @@
 {
-  "last_checked": "2026-12-23T13:43+01:00",
-  "note": "23 dec: Veckokoll (4 sidladdningar, inga blockeringar). Hobbit amazon.de B0GWSDDFFJ: ingen featured offer, inget pris. amazon.se CBB-sök: Avatar 4 425,64 kr (+3 % mot trend), Spider-Man 5 653,59, TMNT 5 894,59, Reality Fracture B0GXC667JV nu köpbar 5 928,52 (+84 %), Innistrad MH köpbar igen 4 171,08+216,29 (+101 %), MOM Aftermath 3 927,23+216,29; säljare ej verifierade. amazon.de 30th ETB-sök: B0H8SV3WJ8 USD 176,79+21,33, B0H78BB9TY USD 187,07+16,68 (båda ~+80 % mot trend). Lorwyns Darkness B0FQTNYB6V kan inte skickas till Sverige. Inga larm.",
+  "last_checked": "2026-12-30T13:44+01:00",
+  "note": "30 dec: Veckokoll lyckad: Hobbit-produktsida (kan inte skickas till Sverige), amazon.de CBB-sök, amazon.se CBB-sök, amazon.se 30th ETB-sök (4 sidladdningar, inga blockeringar). amazon.de Innistrad Midnight Hunt EN åter köpbar men +65 % mot trend och säljare ej visad; inga engelska köpbara erbjudanden ≥10 % under trend. Inga larm.",
   "listings": {
     "amazon.se/B0996W4YC6": {
       "item": "mtg-innistrad-midnight-hunt-cbb",
-      "in_stock": true,
-      "price_sek": 4171.08,
-      "shipping_sek": 216.29,
-      "seen": "2026-12-23T13:43+01:00",
-      "stock": "Add to basket, 1 kvar (sökresultat)",
+      "in_stock": false,
+      "price_sek": null,
+      "shipping_sek": null,
+      "seen": "2026-12-30T13:44+01:00",
+      "stock": "See options (ingen featured offer) (sökresultat)",
       "title": "Magic: The Gathering - Innistrad Midnight Hunt Collector Booster Display of 12 Booster Packs",
       "lang": "okänt (ej visat i sök)",
-      "note": "Sök 23 dec: köpbar igen 4 171,08 + 216,29 kr (växlar mellan See options och köpbar sedan okt, samma tredjepartsmönster). Trend €193,55 ≈ 2 184 kr -> +101 %. Säljare ej verifierad. Inget larm.",
-      "delivery": "9–13 jan",
-      "seller": "ej visad i sök (troligen tredjepart, samma som okt)"
+      "note": "Sök 30 dec: See options (ingen featured offer). Inte bekräftat köpbar nu. 4 171,08 kr (1 new offer). Inget larm.",
+      "delivery": null,
+      "seller": null,
+      "last_known_offer": {
+        "seen": "2026-12-23T13:43+01:00",
+        "currency": "SEK",
+        "price": 4171.08,
+        "shipping": 216.29
+      }
     },
     "amazon.se/B0GF44F4MG": {
       "item": "mtg-marvel-super-heroes-cbb",
@@ -27,13 +33,15 @@
     "amazon.de/B0GXGXJ55L": {
       "item": "mtg-reality-fracture-cbb",
       "in_stock": false,
-      "stock": "See options (ingen featured offer)",
+      "stock": "See options (ingen featured offer) (sökresultat)",
       "lang": "English",
-      "seen": "2026-12-16T13:45+01:00",
+      "seen": "2026-12-30T13:44+01:00",
       "title": "Shattered Reality Collector's Booster Display | 12 Boosters (English Version)",
-      "note": "Sök 2 dec (första passet, under veck, ej omfotograferad): See options, inte köpbar nu. Oförändrat mot 25 nov.",
+      "note": "Sök 30 dec: See options (ingen featured offer). Inte bekräftat köpbar nu. Inget larm.",
       "price_usd": null,
-      "shipping_usd": null
+      "shipping_usd": null,
+      "delivery": null,
+      "seller": null
     },
     "amazon.de/B0G881RW2S": {
       "item": "mtg-marvel-super-heroes-cbb",
@@ -65,15 +73,15 @@
     "amazon.de/B0DWVDFYX1": {
       "item": "mtg-marvel-s-spider-man-cbb",
       "in_stock": true,
-      "price_usd": 469.15,
-      "shipping_usd": 7.37,
+      "price_usd": 462.19,
+      "shipping_usd": 7.2,
       "lang": "okänt (ser engelsk ut; ingen German Version-märkning)",
-      "seen": "2026-12-02T13:51+01:00",
+      "seen": "2026-12-30T13:44+01:00",
       "stock": "Add to basket (sökresultat)",
-      "price_sek": 5162.37,
-      "shipping_sek": 74.04,
-      "seller": "ej visad i sök 2 dec",
-      "delivery": "lör 12 dec",
+      "price_sek": 4862.79,
+      "shipping_sek": 75.75,
+      "seller": "ej visad i sök",
+      "delivery": "mån 11 jan",
       "keepa_alert": {
         "at": "2026-11-04T19:09+01:00",
         "buy_box_eur": 469.24,
@@ -83,7 +91,7 @@
         "verify_note": "En sidladdning 4 nov 19:12: 5 162,37 kr + 74,04 kr frakt (≈5 236 kr), i lager, Amazon, leverans 9–13 nov. Cardmarket-trend €348,57 (≈3 840 kr) – ca 36 % över trend. Ingen notis."
       },
       "title": "Marvel's Spider-Man - Collectible Booster Display",
-      "note": "Sök 2 dec (första passet, under veck, ej omfotograferad): USD 469,15 + 7,37 frakt (Was USD 513,10), lev. lör 12 dec. 7 used & new from USD 432,47. Säljare ej visad. Landat ≈ 4874 kr vs trend €348,87 ≈ 3910 kr (+25 %). Nästan oförändrat mot 25 nov (470,73+7,39). Ej nytt i lager, ingen affär. Ej bekräftad på skärmbild.",
+      "note": "Sök 30 dec: Add to basket. USD 462.19 + 7.2 frakt (ned från 469.15), lev. mån 11 jan. Landat ≈ 4 939 kr vs Cardmarket-trend €343.15 (2026-12-28, upp) ≈ 3 855 kr (+28.1 %). More buying choices USD 422,52 (5 used & new). Säljare ej visad i sök. Inget larm.",
       "seller_last_verified": "Amazon (produktsida 2026-11-04)",
       "was_usd": 513.1
     },
@@ -91,35 +99,36 @@
       "item": null,
       "title": "Marvel: Darkhold Destiny | Collectors Booster Display",
       "in_stock": false,
-      "stock": "preorder, release 2027-04-09, leverans tis 20 apr, Add to basket",
-      "price_usd": 543.31,
-      "seen": "2026-12-16T13:45+01:00",
-      "shipping_usd": 6.81,
+      "stock": "preorder, release 2027-04-09, Add to basket (sökresultat)",
+      "price_usd": 538.88,
+      "seen": "2026-12-30T13:44+01:00",
+      "shipping_usd": 6.76,
       "lang": "okänt (ser engelsk ut)",
-      "seller": null,
-      "delivery": "tis 20 apr",
-      "note": "Sök 2 dec (första passet, under veck). Förbeställning, inte i lager nu."
+      "seller": "ej visad i sök",
+      "delivery": "mån 19 apr",
+      "note": "Sök 30 dec: preorder, release 2027-04-09, Add to basket. USD 538.88 + 6.76 frakt (ned från 543.31), lev. mån 19 apr. Landat ≈ 5 741 kr. Säljare ej visad i sök. Inget larm."
     },
     "amazon.de/B0DP1Q9H2Q": {
       "item": "mtg-aetherdrift-cbb",
       "lang": "German (exkluderad)",
       "in_stock": true,
-      "price_usd": 301.35,
-      "seen": "2026-12-02T13:51+01:00",
-      "shipping_usd": 7.36,
-      "stock": "Add to basket (sökresultat, sponsored)",
+      "price_usd": 346.42,
+      "seen": "2026-12-30T13:44+01:00",
+      "shipping_usd": 7.17,
+      "stock": "Add to basket, 9 kvar (sökresultat)",
       "title": "Ätherdrift Collector's Booster Display (German Version)",
-      "delivery": "lör 12 dec",
-      "note": "Sök 2 dec övre rad (verifierad skärmbild, sponsored): USD 301,35 (RRP USD 354,59), German Version, exkluderad."
+      "delivery": "mån 11 jan",
+      "note": "Sök 30 dec: Add to basket, 9 kvar. USD 346.42 + 7.17 frakt (upp från 301.35), lev. mån 11 jan. Landat ≈ 3 720 kr vs Cardmarket-trend €244.12 (2026-12-28, ned) ≈ 2 742 kr (+35.7 %). Säljare ej visad i sök. Tysk version, exkluderad. Inget larm.",
+      "seller": "ej visad i sök"
     },
     "amazon.de/B0GWSDDFFJ": {
       "item": "mtg-hobbit-cbb",
       "title": "Magic: The Gathering | The Hobbit Collector's Booster Display",
       "in_stock": false,
       "price": null,
-      "seen": "2026-12-23T13:43+01:00",
+      "seen": "2026-12-30T13:44+01:00",
       "asin_note": "Rättat ASIN 17 okt (tidigare felstavat B0GWSDDFFF gav 'Page Not Found').",
-      "stock": "Ingen featured offer (bara See All Buying Options); inget pris/säljare/leverans visat",
+      "stock": "Kan inte skickas till valt leveransland (Sverige); ingen Add to basket eller Buy now",
       "seller": null,
       "delivery": null,
       "other_offers": [
@@ -131,7 +140,7 @@
       "price_usd": null,
       "shipping_usd": null,
       "currency_note": "Produktsidan visade USD vid leverans till Sverige. Landat 880,99 USD ≈ 9012 kr (kurs USD 10.2291 i data.json, rate_date 2026-11-27). Moms kan tillkomma i kassan för tredjepart (sidan: priser sålda av Amazon inkluderar moms; för övriga kan moms tillkomma).",
-      "note": "23 dec 13:40: produktsidan utan featured offer, ingen Add to basket, inget \"New (N) from\"-rad. Erbjudandelistan ej öppnad. Gustaf äger redan Hobbit-displayen. Inget larm.",
+      "note": "30 dec 13:39: produktsidan säger att varan inte kan skickas till Sverige. Inget pris, ingen säljare och inga andra köpalternativ visades. Produktsidans produktinformation anger ASIN B0GXC89N66, som skiljer sig från URL:ens B0GWSDDFFJ. Gustaf äger redan Hobbit-displayen. Inget larm.",
       "last_featured_offer": {
         "seen": "2026-12-02T13:51+01:00",
         "seller": "JS-Warenhandel",
@@ -176,15 +185,15 @@
     "amazon.se/B0DWVDFYX1": {
       "item": "mtg-marvel-s-spider-man-cbb",
       "in_stock": true,
-      "price_sek": 5653.59,
+      "price_sek": 5473.36,
       "shipping_sek": 0,
       "lang": "English",
-      "seen": "2026-12-23T13:43+01:00",
-      "delivery": "mån 28 dec",
+      "seen": "2026-12-30T13:44+01:00",
+      "delivery": "fre 15 jan",
       "stock": "Add to basket (sökresultat)",
       "seller": "skickas av Amazon",
       "title": "Magic: The Gathering | Marvel's Spider-Man Collectible Booster (English Version)",
-      "note": "Sök 23 dec: 5 653,59 kr fri frakt (upp från 5 433). Trend €342,11 ≈ 3 860 kr -> +46 %. Ingen affär."
+      "note": "Sök 30 dec: Add to basket. SEK 5473.36 + 0 frakt (ned från 5653.59), lev. fre 15 jan. Fri leverans anges för första order som skickas av Amazon. Landat ≈ 5 473 kr vs Cardmarket-trend €343.15 (2026-12-28, upp) ≈ 3 855 kr (+42.0 %). Inget larm."
     },
     "amazon.se/B0G881RW2S": {
       "item": "mtg-marvel-super-heroes-cbb",
@@ -214,13 +223,14 @@
       "item": "mtg-duskmourn-house-of-horror-cbb",
       "lang": "German (exkluderad)",
       "in_stock": true,
-      "price_sek": 2791.31,
-      "seen": "2026-11-25T13:50+01:00",
+      "price_sek": 2830.7,
+      "seen": "2026-12-30T13:44+01:00",
       "title": "Duskmourn: Home of Horror Collector-Booster Display (German Version)",
       "shipping_sek": 0,
-      "delivery": "tor 3 dec",
+      "delivery": "tis 12 jan",
       "stock": "Add to basket (sökresultat)",
-      "seller": "skickas av Amazon"
+      "seller": "skickas av Amazon",
+      "note": "Sök 30 dec: Add to basket. SEK 2830.7 + 0 frakt (upp från 2791.31), lev. tis 12 jan. Fri leverans anges för första order som skickas av Amazon. Landat ≈ 2 831 kr vs Cardmarket-trend €519.3 (2026-12-28, oförändrad) ≈ 5 834 kr (-51.5 %). Tysk version, exkluderad. Inget larm."
     },
     "amazon.de/B0G8T844N8": {
       "item": "mtg-marvel-super-heroes-cbb",
@@ -263,30 +273,30 @@
     "amazon.se/B0FHJHP2DK": {
       "item": "mtg-avatar-the-last-airbender-cbb",
       "in_stock": true,
-      "price_sek": 4425.64,
+      "price_sek": 4403.3,
       "shipping_sek": 0,
       "lang": "English",
       "seller": "skickas av Amazon",
-      "seen": "2026-12-23T13:43+01:00",
-      "delivery": "mån 28 dec",
+      "seen": "2026-12-30T13:44+01:00",
+      "delivery": "mån 18 jan",
       "stock": "Add to basket (sökresultat)",
       "search_note_2026_11_18": "Avatar Collector Display syntes inte på amazon.se CBB-sök sida 1 den 18 nov; inte markerad som slutsåld (kan ligga längre ned i sök / sida 2).",
       "search_note_2026_11_25": "Avatar Collector Display syntes inte på amazon.se CBB-sök sida 1 den 25 nov; inte markerad som slutsåld (kan ligga längre ned i sök / sida 2).",
       "search_note_2026_12_02": "Inte synlig på amazon.se CBB-sök sida 1 övre del 2 dec; sidan under veck ej omfotograferad (fliken stängd). Inte markerad som slutsåld.",
-      "note": "Sök 23 dec: 4 425,64 kr fri frakt (upp från 4 389,81). Trend €380,25 ≈ 4 290 kr -> +3 %. Säljare ej visad i sök. Ingen affär."
+      "note": "Sök 30 dec: Add to basket. SEK 4403.3 + 0 frakt (ned från 4425.64), lev. mån 18 jan. Fri leverans anges för första order som skickas av Amazon. Landat ≈ 4 403 kr vs Cardmarket-trend €382.71 (2026-12-28, ned) ≈ 4 299 kr (+2.4 %). Inget larm."
     },
     "amazon.de/B0FRBFT2BK": {
       "item": "bl-tmt-cbb",
       "title": "Teenage Mutant Ninja Turtles - Collector's Booster Display",
       "in_stock": true,
-      "stock": "Only 1 left (sökresultat, Add to basket)",
-      "price_usd": 458.14,
-      "shipping_usd": 16.61,
+      "stock": "Add to basket, 1 kvar (sökresultat)",
+      "price_usd": 454.4,
+      "shipping_usd": 16.48,
       "lang": "okänt (ser engelsk ut; ingen German Version-märkning)",
-      "seen": "2026-12-16T13:45+01:00",
-      "delivery": "24 dec–2 jan",
-      "note": "amazon.de CBB-sök 16 dec ~13:44: USD 458,14 + 16,61 frakt (Was USD 474,52), 1 kvar, lev. 24 dec–2 jan. Andra listning USD 473,13, 2 kvar. Säljare ej visad. Landat ≈ 4 949 kr vs köpliste-trend €278,41 (12 dec) ≈ 3 140 kr (+58 %). Ej nytt i lager, ingen affär.",
-      "seller": "ej visad i sök 2 dec",
+      "seen": "2026-12-30T13:44+01:00",
+      "delivery": "11–16 jan",
+      "note": "Sök 30 dec: Add to basket, 1 kvar. USD 454.4 + 16.48 frakt (ned från 458.14), lev. 11–16 jan. Landat ≈ 4 954 kr vs Cardmarket-trend €286.39 (2026-12-28, upp) ≈ 3 217 kr (+54.0 %). Was USD 478,66; Get it faster USD 469,27 (2 kvar), frakt och datum ej visade. Säljare ej visad i sök. Inget larm.",
+      "seller": "ej visad i sök",
       "was_usd": 474.52,
       "other_offers": [
         {
@@ -299,24 +309,28 @@
       "title": "TMNT Collector's Booster Display (German Version)",
       "lang": "German (exkluderad)",
       "in_stock": true,
-      "price_usd": 420.59,
-      "seen": "2026-12-02T13:51+01:00",
-      "shipping_usd": 6.67,
-      "delivery": "tor 3 dec",
+      "price_usd": 344.77,
+      "seen": "2026-12-30T13:44+01:00",
+      "shipping_usd": 6.49,
+      "delivery": "mån 11 jan",
       "stock": "Add to basket (sökresultat)",
-      "search_note_2026_12_02": "Sök 2 dec (första passet): TMNT Collector's (German Version) USD 420.59 (exkluderad). Ej omfotograferad under veck."
+      "search_note_2026_12_02": "Sök 2 dec (första passet): TMNT Collector's (German Version) USD 420.59 (exkluderad). Ej omfotograferad under veck.",
+      "seller": "ej visad i sök",
+      "note": "Sök 30 dec: Add to basket. USD 344.77 + 6.49 frakt (ned från 420.59), lev. mån 11 jan. Landat ≈ 3 696 kr vs Cardmarket-trend €286.39 (2026-12-28, upp) ≈ 3 217 kr (+14.9 %). Was USD 382,47. Säljare ej visad i sök. Tysk version, exkluderad. Inget larm."
     },
     "amazon.de/B0DWTY71R8": {
       "item": "mtg-marvel-s-spider-man-cbb",
       "lang": "German (exkluderad)",
       "in_stock": true,
-      "price_usd": 490.02,
-      "seen": "2026-12-02T13:51+01:00",
-      "shipping_usd": 6.8,
+      "price_usd": 498.92,
+      "seen": "2026-12-30T13:44+01:00",
+      "shipping_usd": 6.62,
       "title": "Spider-Man Collector's Booster Display (German Version)",
-      "delivery": "mån 7 dec",
-      "stock": "Add to basket (sökresultat); More buying choices from USD 336.11",
-      "search_note_2026_12_02": "Sök 2 dec (första passet): Spider-Man Collector's (German Version) USD 490.02 (exkluderad). Ej omfotograferad under veck."
+      "delivery": "tors 14 jan",
+      "stock": "Add to basket (sökresultat)",
+      "search_note_2026_12_02": "Sök 2 dec (första passet): Spider-Man Collector's (German Version) USD 490.02 (exkluderad). Ej omfotograferad under veck.",
+      "seller": "ej visad i sök",
+      "note": "Sök 30 dec: Add to basket. USD 498.92 + 6.62 frakt (upp från 490.02), lev. tors 14 jan. Landat ≈ 5 319 kr vs Cardmarket-trend €343.15 (2026-12-28, upp) ≈ 3 855 kr (+38.0 %). More buying choices USD 327,26 (3 used & new). Säljare ej visad i sök. Tysk version, exkluderad. Inget larm."
     },
     "amazon.de/B0H8SV3WJ8": {
       "item": "pkm-30c-etb",
@@ -362,23 +376,27 @@
       "note": "Sök 23 dec: USD 187,07 (was 242,48) + 16,68 ≈ 2 148 kr vs trend ≈ 1 155 kr -> +86 %. Säljare ej visad. Inget larm."
     },
     "amazon.de/B0GF44F4MG": {
-      "price_usd": 555.07,
-      "shipping_usd": 17.23,
-      "seen": "2026-10-28T13:38+01:00",
+      "price_usd": 444.24,
+      "shipping_usd": 9.03,
+      "seen": "2026-12-30T13:44+01:00",
       "item": "mtg-marvel-super-heroes-cbb",
       "in_stock": true,
-      "stock": "4 kvar"
+      "stock": "Add to basket, 1 kvar (sökresultat)",
+      "lang": "okänt (ej visat i sök)",
+      "delivery": "12–13 jan",
+      "seller": "ej visad i sök",
+      "note": "Sök 30 dec: Add to basket, 1 kvar. USD 444.24 + 9.03 frakt (ned från 555.07), lev. 12–13 jan. Landat ≈ 4 769 kr vs Cardmarket-trend €328.08 (2026-12-28, upp) ≈ 3 685 kr (+29.4 %). Säljare ej visad i sök. Inget larm."
     },
     "amazon.se/B0FRBFT2BK": {
       "item": "bl-tmt-cbb",
       "title": "TMNT Collectible Booster Box (English)",
-      "price_sek": 5894.59,
+      "price_sek": 5816.56,
       "shipping_sek": 0,
       "in_stock": true,
       "lang": "English",
-      "note": "Sök 23 dec: 5 894,59 kr fri frakt (upp från 5 669,35 11 nov). Långt över trend. Ingen affär.",
-      "seen": "2026-12-23T13:43+01:00",
-      "delivery": "mån 28 dec",
+      "note": "Sök 30 dec: Add to basket. SEK 5816.56 + 0 frakt (ned från 5894.59), lev. tors 14 jan. Fri leverans anges för första order som skickas av Amazon. Landat ≈ 5 817 kr vs Cardmarket-trend €286.39 (2026-12-28, upp) ≈ 3 217 kr (+80.8 %). Inget larm.",
+      "seen": "2026-12-30T13:44+01:00",
+      "delivery": "tors 14 jan",
       "stock": "Add to basket (sökresultat)",
       "seller": "skickas av Amazon",
       "search_note_2026_11_18": "TMNT Collector Display syntes inte på amazon.se CBB-sök sida 1 den 18 nov; inte markerad som slutsåld (kan ligga längre ned i sök / sida 2).",
@@ -387,25 +405,34 @@
     },
     "amazon.se/B0GXC667JV": {
       "item": "mtg-reality-fracture-cbb",
-      "price_sek": 5928.52,
-      "in_stock": true,
-      "stock": "Add to basket (sökresultat)",
-      "seen": "2026-12-23T13:43+01:00",
+      "price_sek": null,
+      "in_stock": false,
+      "stock": "See options (ingen featured offer) (sökresultat)",
+      "seen": "2026-12-30T13:44+01:00",
       "title": "Magic: The Gathering Reality Fracture (English Version)",
       "lang": "English",
-      "note": "Sök 23 dec: nu köpbar 5 928,52 kr fri frakt (2 dec: See options from 1 800 kr). Trend €285,16 ≈ 3 217 kr -> +84 %. Säljare ej verifierad, språk ej angivet i sök. Gustaf har redan beställt Reality Fracture. Inget larm.",
-      "shipping_sek": 0,
-      "delivery": "8–12 jan",
-      "seller": "ej visad i sök"
+      "note": "Sök 30 dec: See options (ingen featured offer). Inte bekräftat köpbar nu. from 5 928,52 kr (3 new offers). Inget larm.",
+      "shipping_sek": null,
+      "delivery": null,
+      "seller": null,
+      "last_known_offer": {
+        "seen": "2026-12-23T13:43+01:00",
+        "currency": "SEK",
+        "price": 5928.52,
+        "shipping": 0
+      }
     },
     "amazon.de/B0FJNQ3DHX": {
       "item": "mtg-avatar-the-last-airbender-cbb",
-      "price_usd": 550.65,
-      "shipping_usd": 20.64,
+      "price_usd": 523.9,
+      "shipping_usd": 19.65,
       "in_stock": true,
-      "stock": "2 kvar",
+      "stock": "Add to basket, 1 kvar (sökresultat)",
       "lang": "okänt",
-      "seen": "2026-11-04T13:36+01:00"
+      "seen": "2026-12-30T13:44+01:00",
+      "delivery": "9–12 jan",
+      "seller": "ej visad i sök",
+      "note": "Sök 30 dec: Add to basket, 1 kvar. USD 523.9 + 19.65 frakt (ned från 550.65), lev. 9–12 jan. Landat ≈ 5 719 kr vs Cardmarket-trend €382.71 (2026-12-28, ned) ≈ 4 299 kr (+33.0 %). More buying choices USD 518,56 (7 new offers). Säljare ej visad i sök. Inget larm."
     },
     "amazon.de/B0GXLJMB2Z": {
       "item": "mtg-reality-fracture-cbb",
@@ -413,9 +440,12 @@
       "shipping_usd": null,
       "in_stock": false,
       "lang": "German (exkluderad)",
-      "seen": "2026-11-25T13:50+01:00",
+      "seen": "2026-12-30T13:44+01:00",
       "title": "Shattered Reality Collector's Booster Display (German Version)",
-      "stock": "See options (ingen featured offer / inget pris i sök)"
+      "stock": "See options (ingen featured offer) (sökresultat)",
+      "delivery": null,
+      "seller": null,
+      "note": "Sök 30 dec: See options (ingen featured offer). Inte bekräftat köpbar nu. Tysk version, exkluderad. Inget larm."
     },
     "amazon.de/B08N25VNL5": {
       "item": null,
@@ -434,14 +464,14 @@
       "item": "pkm-30c-etb",
       "title": "Pokémon TCG: 30th Celebration Elite Trainer Box",
       "in_stock": true,
-      "stock": "Add to basket (sökresultat), Only 3 left in stock",
-      "price_sek": 2271.99,
+      "stock": "Add to basket (sökresultat)",
+      "price_sek": 2719.34,
       "lang": "okänt",
-      "seen": "2026-12-16T13:45+01:00",
-      "note": "Sök amazon.se 16 dec ~13:43 (skärmbild verifierad): Add to basket, 2 271,99 kr (ned från 2 668,50 kr 2 dec), fri frakt 24–29 dec, endast 3 kvar. More buying choices from kr 2 112,46 (6 new offers). Säljare ej visad i sök. Landat 2 272 kr vs Cardmarket-trend €106,66 (9 dec) ≈ 1 203 kr (+89 %). Redan köpbar tidigare; ingen affär, inget larm.",
+      "seen": "2026-12-30T13:44+01:00",
+      "note": "Sök 30 dec: Add to basket. SEK 2719.34 + 0 frakt (upp från 2271.99), lev. mån 18 jan. Fri leverans anges för första order som skickas av Amazon. Landat ≈ 2 719 kr vs Cardmarket-trend €105.29 (2026-12-28, upp) ≈ 1 183 kr (+129.9 %). Inget larm.",
       "shipping_sek": 0,
       "seller": "skickas av Amazon",
-      "delivery": "FREE delivery 24–29 Dec"
+      "delivery": "mån 18 jan"
     },
     "amazon.se/B0H8SVJL9F": {
       "item": "pkm-30c-etb",
@@ -457,42 +487,56 @@
     "amazon.se/B0BNM2FNGD": {
       "item": null,
       "title": "March of the Machine: The Aftermath Collector Booster Box | 12 Packs (72 Magic Cards)",
-      "in_stock": true,
-      "stock": "Add to basket, 2 kvar (sökresultat)",
-      "price_sek": 3927.23,
+      "in_stock": false,
+      "stock": "See options (ingen featured offer) (sökresultat)",
+      "price_sek": null,
       "lang": "okänt (ej visat i sök)",
-      "seen": "2026-12-23T13:43+01:00",
-      "note": "Sök 23 dec: köpbar 3 927,23 + 216,29 kr (Aftermath 12-pack, 72 kort). Säljare ej verifierad (troligen tredjepart). Inget larm.",
-      "shipping_sek": 216.29,
-      "delivery": "9–13 jan"
+      "seen": "2026-12-30T13:44+01:00",
+      "note": "Sök 30 dec: See options (ingen featured offer). Inte bekräftat köpbar nu. 3 927,23 kr (1 new offer). Inget larm.",
+      "shipping_sek": null,
+      "delivery": null,
+      "last_known_offer": {
+        "seen": "2026-12-23T13:43+01:00",
+        "currency": "SEK",
+        "price": 3927.23,
+        "shipping": 216.29
+      },
+      "seller": null
     },
     "amazon.se/B09M8ZFLZJ": {
       "item": null,
       "title": "Collector Booster Omega Box",
-      "in_stock": true,
-      "stock": "Add to basket (sökresultat)",
-      "price_sek": 1698.18,
+      "in_stock": false,
+      "stock": "See options (ingen featured offer) (sökresultat)",
+      "price_sek": null,
       "lang": "Multi (enligt listning)",
-      "seen": "2026-12-23T13:43+01:00",
-      "note": "Sök 23 dec: Collector Booster Omega Box, 1 698,18 + 25,17 kr. Ej en vanlig display.",
-      "shipping_sek": 25.17,
-      "delivery": "28 jan–3 feb"
+      "seen": "2026-12-30T13:44+01:00",
+      "note": "Sök 30 dec: See options (ingen featured offer). Inte bekräftat köpbar nu. 1 787,49 kr (2 new offers); ej en vanlig display. Inget larm.",
+      "shipping_sek": null,
+      "delivery": null,
+      "last_known_offer": {
+        "seen": "2026-12-23T13:43+01:00",
+        "currency": "SEK",
+        "price": 1698.18,
+        "shipping": 25.17
+      },
+      "seller": null
     },
     "amazon.de/B0H6KL85R3": {
       "item": "bl-trk-cbb",
       "title": "Magic: The Gathering | Star Trek Collectible Booster Display",
       "in_stock": true,
       "lang": "okänt (ser engelsk ut; ingen German Version-märkning)",
-      "seen": "2026-12-02T13:51+01:00",
-      "price_usd": 510.96,
-      "shipping_usd": 7.42,
-      "seller": "ej visad i sök 2 dec",
-      "delivery": "mån 14 dec",
+      "seen": "2026-12-30T13:44+01:00",
+      "price_usd": 476.59,
+      "shipping_usd": 7.26,
+      "seller": "ej visad i sök",
+      "delivery": "tors 14 jan",
       "stock": "Add to basket (sökresultat)",
       "other_offers_from_usd": 555.66,
       "other_offers_note": "Other sellers on Amazon: New (3) from USD 555.66 (listan öppnades inte)",
-      "note": "Sök 2 dec (övre delen verifierad på skärmbild): USD 510,96 + 7,42 frakt (RRP USD 551,58), lev. mån 14 dec, Deliver to Sweden. More buying choices from USD 503,31 (2 new offers, only 2 left). Säljare ej visad i sök. Landat ≈ 5303 kr vs trend €344,19 ≈ 3858 kr (+37 %). Redan i lager 25 nov (då 491,95+14,04 USD); ingen nyhet, ingen affär.",
-      "price_sek": null,
+      "note": "Sök 30 dec: Add to basket. USD 476.59 + 7.26 frakt (ned från 510.96), lev. tors 14 jan. Landat ≈ 5 091 kr vs Cardmarket-trend €329.87 (2026-12-28, ned) ≈ 3 706 kr (+37.4 %). RRP USD 538,88. Säljare ej visad i sök. Inget larm.",
+      "price_sek": 5014.3,
       "seller_last_verified": "Amazon (produktsida 2026-11-18)",
       "was_usd": 551.58,
       "other_offers": [
@@ -505,14 +549,14 @@
       "item": "mtg-avatar-the-last-airbender-cbb",
       "title": "Magic: The Gathering | Avatar - Lord of the Elements Collector's Booster Display",
       "in_stock": false,
-      "price_usd": 519.74,
-      "stock": "See options (sökresultat, sponsored + organiskt)",
+      "price_usd": null,
+      "stock": "See options (ingen featured offer) (sökresultat)",
       "lang": "okänt (ser engelsk ut; ingen German Version-märkning)",
-      "note": "amazon.de CBB-sök 16 dec: See options (var Add to basket USD 511,40 9 dec). Ingen featured offer nu. Pris från 9 dec behållet som senast sedda.",
-      "seen": "2026-12-16T13:45+01:00",
-      "shipping_usd": 22,
-      "seller": "ej visad i sök 2 dec",
-      "delivery": "9–15 dec",
+      "note": "Sök 30 dec: See options (ingen featured offer). Inte bekräftat köpbar nu. Inget larm.",
+      "seen": "2026-12-30T13:44+01:00",
+      "shipping_usd": null,
+      "seller": null,
+      "delivery": null,
       "keepa_alert": {
         "at": "2026-11-25T21:52+01:00",
         "buybox_eur": 375.68,
@@ -522,20 +566,26 @@
         "cause": "Desired price reached (Buy Box + New)",
         "verified": false,
         "verify_note": "Sidladdning 25 nov ~21:55 gav HTTP 503 (Amazon-blockering av automatisk hämtning); pris/säljare/leverans ej verifierade."
+      },
+      "last_known_offer": {
+        "seen": "2026-12-16T13:45+01:00",
+        "currency": "USD",
+        "price": 519.74,
+        "shipping": 22
       }
     },
     "amazon.de/B0GXC667JV": {
       "item": "mtg-reality-fracture-cbb",
       "title": "Reality Fracture Collector Booster Box 12 Packs",
       "in_stock": true,
-      "stock": "Only 10 left (sökresultat, Add to basket)",
+      "stock": "Add to basket, 9 kvar (sökresultat)",
       "lang": "okänt",
-      "note": "amazon.de CBB-sök 16 dec: USD 517,43 + 9,24 frakt, 10 kvar, lev. 22–23 dec. Säljare ej visad. Landat ≈ 5 490 kr vs trend €282,22 (7 dec) ≈ 3 183 kr (+72 %). Ingen affär.",
-      "seen": "2026-12-16T13:45+01:00",
-      "price_usd": 517.43,
-      "shipping_usd": 9.24,
-      "seller": "ej visad i sök 2 dec",
-      "delivery": "22–23 dec",
+      "note": "Sök 30 dec: Add to basket, 9 kvar. USD 513.21 + 9.11 frakt (ned från 517.43), lev. 9–11 jan. Landat ≈ 5 495 kr vs Cardmarket-trend €291.92 (2026-12-28, upp) ≈ 3 279 kr (+67.6 %). Säljare ej visad i sök. Inget larm.",
+      "seen": "2026-12-30T13:44+01:00",
+      "price_usd": 513.21,
+      "shipping_usd": 9.11,
+      "seller": "ej visad i sök",
+      "delivery": "9–11 jan",
       "keepa_alert": {
         "at": "2026-12-17T17:35+01:00",
         "new_eur": 390.99,
@@ -560,12 +610,14 @@
       "title": "Marvel: Darkhold Destiny Collector's booster display (German Version)",
       "in_stock": false,
       "lang": "German (exkluderad)",
-      "price_usd": 553.44,
-      "shipping_usd": 6.94,
-      "stock": "preorder, release 2027-04-09, Add to basket",
-      "delivery": "apr 2027",
-      "seen": "2026-12-02T13:51+01:00",
-      "search_note_2026_12_02": "Sök 2 dec (första passet): Darkhold Destiny German preorder USD 551,58, exkluderad."
+      "price_usd": 538.88,
+      "shipping_usd": 6.76,
+      "stock": "preorder, release 2027-04-09, Add to basket (sökresultat)",
+      "delivery": "mån 19 apr",
+      "seen": "2026-12-30T13:44+01:00",
+      "search_note_2026_12_02": "Sök 2 dec (första passet): Darkhold Destiny German preorder USD 551,58, exkluderad.",
+      "seller": "ej visad i sök",
+      "note": "Sök 30 dec: preorder, release 2027-04-09, Add to basket. USD 538.88 + 6.76 frakt (ned från 553.44), lev. mån 19 apr. Landat ≈ 5 741 kr. Säljare ej visad i sök. Tysk version, exkluderad. Inget larm."
     },
     "amazon.de/B09BR2Y2ML": {
       "item": "mtg-innistrad-midnight-hunt-cbb",
@@ -582,21 +634,32 @@
       "title": "Secrets of Strixhaven Collector's Booster Display (German Version)",
       "in_stock": false,
       "lang": "German (exkluderad)",
-      "stock": "See options (ingen featured offer / inget pris i sök)",
-      "seen": "2026-11-25T13:50+01:00"
+      "stock": "See options (ingen featured offer) (sökresultat)",
+      "seen": "2026-12-30T13:44+01:00",
+      "delivery": null,
+      "seller": null,
+      "note": "Sök 30 dec: See options (ingen featured offer). Inte bekräftat köpbar nu. Tysk version, exkluderad. Inget larm.",
+      "price_usd": null,
+      "shipping_usd": null
     },
     "amazon.se/B0H78BB9TY": {
       "item": "pkm-30c-etb",
       "title": "Pokémon TCG 30th Anniversary Elite Trainer Box",
-      "in_stock": true,
-      "price_sek": 1901.91,
-      "shipping_sek": 216.29,
-      "seller": "ej visad i sök",
-      "delivery": "kr 216.29 delivery 24–30 Dec",
-      "stock": "Add to basket (sökresultat), Only 4 left in stock",
+      "in_stock": false,
+      "price_sek": null,
+      "shipping_sek": null,
+      "seller": null,
+      "delivery": null,
+      "stock": "Currently unavailable; See options (sökresultat)",
       "lang": "okänt (ej visat i sök)",
-      "note": "Sök amazon.se 16 dec ~13:43 (skärmbild verifierad): nu Add to basket (var See options 2 dec), 1 901,91 kr + 216,29 kr frakt, lev. 24–30 dec, endast 4 kvar. Säljare ej visad. Landat 2 118 kr vs Cardmarket-trend €106,66 ≈ 1 203 kr (+76 %). ETB:n var redan köpbar via B0H8SV3WJ8; ingen affär, inget larm.",
-      "seen": "2026-12-16T13:45+01:00"
+      "note": "Sök 30 dec: Currently unavailable; See options. Inte bekräftat köpbar nu. Inget larm.",
+      "seen": "2026-12-30T13:44+01:00",
+      "last_known_offer": {
+        "seen": "2026-12-16T13:45+01:00",
+        "currency": "SEK",
+        "price": 1901.91,
+        "shipping": 216.29
+      }
     },
     "amazon.de/B0DV27CY5V": {
       "item": "mtg-marvel-s-spider-man-cbb",
@@ -614,10 +677,15 @@
     "amazon.de/B0996W4YC6": {
       "item": "mtg-innistrad-midnight-hunt-cbb",
       "title": "Innistrad Midnight Hunt Collector's Booster Display (12 Packs) - EN",
-      "in_stock": false,
-      "stock": "See options (ingen featured offer)",
-      "note": "Sök 2 dec (första passet, under veck): See options, inte köpbar.",
-      "seen": "2026-12-16T13:45+01:00"
+      "in_stock": true,
+      "stock": "Add to basket (sökresultat)",
+      "note": "Sök 30 dec: Add to basket. USD 334.47 + 9.61 frakt (inget aktuellt pris vid förra kontrollen), lev. 15–21 jan. Landat ≈ 3 620 kr vs Cardmarket-trend €195.27 (2026-12-28, upp) ≈ 2 194 kr (+65.0 %). Skickas vanligen inom 4–5 dagar. Säljare ej visad i sök. Inget larm.",
+      "seen": "2026-12-30T13:44+01:00",
+      "lang": "English",
+      "delivery": "15–21 jan",
+      "seller": "ej visad i sök",
+      "price_usd": 334.47,
+      "shipping_usd": 9.61
     },
     "amazon.de/B082J42R57": {
       "item": null,
@@ -642,17 +710,60 @@
       "lang": "okänt (ej visat)",
       "seller": null,
       "note": "Produktsida 23 dec 13:43: \"This item cannot be dispatched to your selected delivery location\". Inget pris/säljare. Språk ej angivet (ingen produkttabell). Inte köpbar till Sverige."
+    },
+    "amazon.de/B0HNRKS13C": {
+      "item": null,
+      "title": "Magic: The Gathering | Nauctis: The Sunken Reich Collector's Booster Display (German Version)",
+      "in_stock": false,
+      "seen": "2026-12-30T13:44+01:00",
+      "lang": "German (exkluderad)",
+      "stock": "preorder, release 2027-02-05, Add to basket (sökresultat)",
+      "delivery": "tis 16 feb",
+      "seller": "ej visad i sök",
+      "note": "Sök 30 dec: preorder, release 2027-02-05, Add to basket. USD 372.08 + 6.76 frakt (inget aktuellt pris vid förra kontrollen), lev. tis 16 feb. Landat ≈ 3 986 kr. Säljare ej visad i sök. Tysk version, exkluderad. Inget larm.",
+      "price_usd": 372.08,
+      "shipping_usd": 6.76
+    },
+    "amazon.de/B0DP19D7WK": {
+      "item": "mtg-aetherdrift-cbb",
+      "title": "Magic: The Gathering | Ätherdrift Collector's Booster Display",
+      "in_stock": false,
+      "seen": "2026-12-30T13:44+01:00",
+      "lang": "okänt (ej visat i sök)",
+      "stock": "See options (ingen featured offer) (sökresultat)",
+      "delivery": null,
+      "seller": null,
+      "note": "Sök 30 dec: See options (ingen featured offer). Inte bekräftat köpbar nu. Sponsrad. Inget larm.",
+      "price_usd": null,
+      "shipping_usd": null
+    },
+    "amazon.de/B0GX2LL3H6": {
+      "item": "mtg-hobbit-cbb",
+      "title": "Magic: The Gathering | The Hobbit Collector's Booster Display (German Version)",
+      "in_stock": false,
+      "seen": "2026-12-30T13:44+01:00",
+      "lang": "German (exkluderad)",
+      "stock": "See options (ingen featured offer) (sökresultat)",
+      "delivery": null,
+      "seller": null,
+      "note": "Sök 30 dec: See options (ingen featured offer). Inte bekräftat köpbar nu. Tysk version, exkluderad. Inget larm.",
+      "price_usd": null,
+      "shipping_usd": null
     }
   },
   "pending_checks": [],
   "unchecked": [
     {
-      "what": "amazon.de CBB-sök",
-      "reason": "4-lastgräns 23 dec, ej laddad (senast kontrollerad 16 dec)"
+      "what": "amazon.de 30th ETB-sök",
+      "reason": "4-lastgräns 30 dec, ej laddad (senast kontrollerad 23 dec)"
     },
     {
       "what": "amazon.de/B0FQTNYB6V Lorwyns Darkness: språk",
-      "reason": "produktsidan visar ingen produkttabell; kan inte skickas till Sverige"
+      "reason": "produktsidan visar ingen produkttabell; kan inte skickas till Sverige (23 dec); syntes inte i sök 30 dec"
+    },
+    {
+      "what": "amazon.se/B0GF44F4MG, amazon.de/B0G881RW2S, amazon.se/B0GXGXJ55L, amazon.se/B0DV27CY5V, amazon.se/B0G881RW2S, amazon.se/B082J42R57, amazon.de/B0G8T844N8, amazon.de/B0H6KK4R81, amazon.de/B0D6WFXZN4, amazon.de/B0H8SV3WJ8, amazon.de/B0H8SVJL9F, amazon.de/B0H78BB9TY, amazon.de/B08N25VNL5, amazon.se/B0H8SVJL9F, amazon.se/B0DP1Q9H2Q, amazon.de/B09BR2Y2ML, amazon.de/B0DV27CY5V, amazon.de/B082J42R57, amazon.de/B0FQTNYB6V",
+      "reason": "Äldre kända listningar som inte syntes på de laddade söksidorna 30 dec; egna produktsidor laddades inte p.g.a. 4-lastgränsen. Ej markerade som slutsålda."
     }
   ],
   "run_log": [
@@ -725,11 +836,16 @@
       "at": "2026-12-23T13:43+01:00",
       "result": "lyckad: Hobbit-produktsida (ingen featured offer), amazon.se CBB-sök, amazon.de 30th ETB-sök, Lorwyns Darkness-produktsida (ej leveransbar till SE). amazon.de CBB-sök okontrollerad (4-lastgräns). Inga larm (nya köpbara listningar långt över trend, säljare ej verifierade).",
       "alerts": 0
+    },
+    {
+      "at": "2026-12-30T13:44+01:00",
+      "result": "lyckad: Hobbit-produktsida (kan inte skickas till Sverige), amazon.de CBB-sök, amazon.se CBB-sök, amazon.se 30th ETB-sök (4 sidladdningar, inga blockeringar). amazon.de Innistrad Midnight Hunt EN åter köpbar men +65 % mot trend och säljare ej visad; inga engelska köpbara erbjudanden ≥10 % under trend. Inga larm.",
+      "alerts": 0
     }
   ],
   "consecutive_failed_runs": 0,
   "blocked_note": null,
-  "last_successful_check": "2026-12-16T13:45+01:00",
+  "last_successful_check": "2026-12-30T13:44+01:00",
   "keepa_alerts_ignored": [
     {
       "at": "2026-10-30T05:36+01:00",
