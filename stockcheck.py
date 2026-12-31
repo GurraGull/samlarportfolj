@@ -66,7 +66,7 @@ if __name__ == "__main__":
             if o.get("manual_stock_check") == "browser":
                 print(f'{"(manuell)":13} {i["id"][:12]:12} {o["source"][:22]:22} – kontrollera i webbläsare (blockerar curl): {o["url"]}'); continue
             r = check(o["url"]); cnt[r["stock_status"]] = cnt.get(r["stock_status"], 0) + 1
-            print(f'{r["stock_status"]:13} {i["id"][:12]:12} {o["source"][:22]:22} {o["price"]:>8} {o["currency"]} {r["stock_evidence"][:90]}{" DÖD LÄNK" if r.get("dead_link") else ""}')
+            print(f'{r["stock_status"]:13} {i["id"][:12]:12} {o["source"][:22]:22} {str(o.get("price") if o.get("price") is not None else "–"):>8} {o["currency"]} {r["stock_evidence"][:90]}{" DÖD LÄNK" if r.get("dead_link") else ""}')
             if not dry:
                 o.update(r); o["in_stock"] = {"in_stock": True, "out_of_stock": False}.get(r["stock_status"])
     for a in p.get("auctions", []):

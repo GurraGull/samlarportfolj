@@ -196,7 +196,7 @@ function dealCands() {
         why: (o.source.includes("Cardmarket") ? "Cardmarket billigaste (ej live-kontr.)" : "I lager ✓ kontrollerat " + ago(o.stock_checked_at)) + (o.fee_pct ? ` · inkl. ${o.fee_pct} % köparskydd` : "") + (o.shipping == null ? " · frakt okänd" : "")}); }
   for (const a of auctions()) if (a.live && a.it && a.d != null && (a.qty || 1) === 1) { const h = (new Date(a.ends_at) - Date.now()) / 36e5, r = riseFor(h);
     c.push({it: a.it, kind: "auction", where: a.platform + " auktion", price: `${a.price_kind} ${kr(a.price)}`, L: a.per, d: a.d, score: a.d - r, url: a.url, b: bench(a.it)[0], ends: a.ends_at,
-      why: `Slutar om ${countdown(a.ends_at)} · ${a.bids ? a.bids + " bud" : "inga bud"} · justerat −${r} % för väntad budhöjning`}); }
+      why: `Slutar om ${countdown(a.ends_at)} · ${a.bids ? a.bids + " bud" : (a.price_kind === "bud" ? "bud finns" : "inga bud")} · justerat −${r} % för väntad budhöjning`}); }
   return c.sort((x, y) => y.score - x.score);
 }
 function restock() {

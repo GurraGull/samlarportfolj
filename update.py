@@ -102,7 +102,7 @@ elif a[0] == "alert-rm":
 elif a[0] == "check":
     R = {"SEK": 1, **p["rates"]}; DS = p["deal_settings"]
     def landed(o):
-        if o["currency"] not in R: return None
+        if o["currency"] not in R or o.get("price") is None: return None
         b = (o["price"] + (o.get("shipping") or 0)) * R[o["currency"]]
         if o["origin"] == "non-EU": b = b * (1 + DS["customs_pct"] / 100) * (1 + DS["import_vat_pct"] / 100) + DS["non_eu_handling_fee_sek"]
         return b

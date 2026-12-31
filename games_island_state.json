@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T09:47+01:00",
+  "checked_at": "2026-12-31T09:51+01:00",
   "source": "Games Island MCP https://mcp.games-island.eu/mcp search_products: Collector Booster Display, 30th Celebration, Evolving Skies",
   "rules": "Ingen prisinhämtning (butikens regel för KI). Ingen crawling av games-island.eu. Read-only.",
   "products": {
@@ -36,14 +36,14 @@
       "name": "Avatar: The Last Airbender Collector Booster Display - Englisch",
       "kind": "mtg_collector_display",
       "language": "engelska",
-      "status": "out_of_stock",
-      "status_raw": "Ausverkauft",
+      "status": "in_stock",
+      "status_raw": "auf Lager",
       "date": null,
       "url": "https://games-island.eu/Avatar-The-Last-Airbender-Collector-Booster-Display-Englisch",
       "item_id": "mtg-avatar-the-last-airbender-cbb",
       "buylist_id": "bl-tla-cbb",
       "first_seen": "2026-10-19T16:07+02:00",
-      "changed_at": "2026-12-10T10:05+01:00"
+      "changed_at": "2026-12-31T09:51+01:00"
     },
     "836223": {
       "kArtikel": 836223,
@@ -358,14 +358,14 @@
       "name": "MTG - March of the Machine Collector Booster Display - Japanisch",
       "kind": "mtg_collector_display",
       "language": "japanska",
-      "status": "out_of_stock",
-      "status_raw": "Ausverkauft",
+      "status": "in_stock",
+      "status_raw": "auf Lager",
       "date": null,
       "url": "https://games-island.eu/MTG-March-of-the-Machine-Collector-Booster-Display-Japanisch",
       "item_id": null,
       "buylist_id": null,
       "first_seen": "2026-10-19T16:07+02:00",
-      "changed_at": "2026-10-19T16:07+02:00"
+      "changed_at": "2026-12-31T09:51+01:00"
     },
     "1098663": {
       "kArtikel": 1098663,
@@ -652,14 +652,14 @@
       "name": "Pokemon TCG - 30th Celebration Collection Booster Bundle - Englisch",
       "kind": "pokemon_sealed",
       "language": "engelska",
-      "status": "in_stock",
-      "status_raw": "auf Lager",
+      "status": "out_of_stock",
+      "status_raw": "Ausverkauft",
       "date": null,
       "url": "https://games-island.eu/Pokemon-TCG-30th-Celebration-Collection-Booster-Bundle-Englisch",
       "item_id": null,
       "buylist_id": null,
       "first_seen": "2026-10-19T16:07+02:00",
-      "changed_at": "2026-12-14T09:46+01:00"
+      "changed_at": "2026-12-31T09:51+01:00"
     },
     "1182325": {
       "kArtikel": 1182325,
@@ -761,7 +761,8 @@
     }
   },
   "last_events": [
-    "GAMES ISLAND NY: Duskmourn: House of Horror Collector Booster Display - Englisch – Ausverkauft https://games-island.eu/Duskmourn-House-of-Horror-Collector-Booster-Display-Englisch"
+    "GAMES ISLAND RESTOCK: Avatar: The Last Airbender Collector Booster Display - Englisch – auf Lager (out_of_stock → in_stock) https://games-island.eu/Avatar-The-Last-Airbender-Collector-Booster-Display-Englisch",
+    "GAMES ISLAND SLUT: Pokemon TCG - 30th Celebration Collection Booster Bundle - Englisch – Ausverkauft"
   ],
-  "last_events_at": "2026-12-21T09:50+01:00"
+  "last_events_at": "2026-12-31T09:51+01:00"
 }
